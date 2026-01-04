@@ -1,0 +1,20 @@
+{
+    "navbar": {
+      "home": "Bosh sahifa",
+      "skills": "Ko‘nikmalar",
+      "about": "Men haqimda",
+      "projects": "Loyihalar",
+      "contact": "Aloqa"
+    },
+    "landing": {
+      "name": "Asqaraliyev Faxriddin",
+      "title": "Full Stack Developer",
+      "subtitle": "O‘zbekistandan dunyoga qarab masshtabli tizimlar va haqiqiy yechimlarni yarataman",
+      "my_works_btn": "Mening ishlari →",
+      "contact_btn": "Bog'lanish",
+      "projects": "Loyihalar",
+      "age": "Yosh",
+      "languages": "Tillar"
+    }
+  }
+  
