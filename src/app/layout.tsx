@@ -14,9 +14,30 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Faxriddin Asqaraliyev | Full Stack Developer",
-  description:
-    "Full Stack Developer portfolio. React, Next.js, TypeScript, Tailwind CSS.",
+  description: "Full Stack Developer portfolio. React, Next.js, TypeScript, Tailwind CSS.",
+  icons: {
+    icon: [
+      { url: "/images/logo.png", sizes: "86x86", type: "image/png" },
+    ]
+  },
+  openGraph: {
+    title: "Faxriddin Asqaraliyev | Full Stack Developer",
+    description: "Full Stack Developer portfolio",
+    url: "https://your-portfolio.com",
+    siteName: "Faxriddin Portfolio",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Faxriddin Asqaraliyev",
+      },
+    ],
+    locale: "en_US",
+    type: "website",
+  },
 };
+
 
 export default function RootLayout({
   children,

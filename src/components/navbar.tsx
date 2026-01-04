@@ -104,8 +104,10 @@ const Navbar: React.FC = () => {
         {/* bottom line + controls */}
         <div className="mt-auto px-6 py-4 border-t dark:border-gray-800">
           <div className="flex justify-center">
-            <div className="px-3 py-1 rounded-full border text-sm">
+            <div className="px-3 py-1  text-sm">
               <LangSwitch />
+              <ThemeToggle />
+
             </div>
           </div>
         </div>
