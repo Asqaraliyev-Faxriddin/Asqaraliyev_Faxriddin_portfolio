@@ -5,6 +5,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { useTranslations } from 'next-intl';
 import LangSwitch from './LangSwitch';
+import ThemeToggle from './ThemeToggle';
 
 const Navbar: React.FC = () => {
   const t = useTranslations('navbar');
@@ -47,8 +48,9 @@ const Navbar: React.FC = () => {
           {/* Right controls */}
           <div className="flex items-center gap-2">
             {/* kichraytirilgan, shakl berilgan */}
-            <div className="flex items-center gap-1 px-2 py-1 rounded-full border border-gray-300 dark:border-gray-700">
+            <div className="flex items-center gap-1 px-2 py-1  border-gray-300 dark:border-gray-700">
               <LangSwitch />
+              <ThemeToggle />
             </div>
 
             {/* Mobile button */}
