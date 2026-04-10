@@ -1,40 +1,46 @@
-// 'use client';
+"use client";
 
-// import { useEffect, useState } from 'react';
-// import { useRouter } from 'next/navigation';
-// import LoadingAnimation from '@/components/LoadingAnimation';
-// import LandingPage from "@/components/LandingPage";
+import { useEffect, useState } from "react";
+import LoadingAnimation from "@/components/LoadingAnimation";
+import HeroSection from "@/components/sections/HeroSection";
+import AboutSection from "@/components/sections/AboutSection";
+import SkillsSection from "@/components/sections/SkillsSection";
+import ProjectsSection from "@/components/sections/ProjectsSection";
+import ContactSection from "@/components/sections/ContactSection";
 
-// export default function HomePage() {
-//   const router = useRouter();
-//   const [showLoading, setShowLoading] = useState(false);
-//   const [showLanding, setShowLanding] = useState(false);
+export default function HomePage() {
+  const [showLoading, setShowLoading] = useState(false);
+  const [ready, setReady] = useState(false);
 
+  useEffect(() => {
+    // Show loading only on first visit per session
+    const hasVisited = sessionStorage.getItem("portfolio_visited");
+    if (!hasVisited) {
+      setShowLoading(true);
+    } else {
+      setReady(true);
+    }
+  }, []);
 
+  const handleLoadingComplete = () => {
+    setShowLoading(false);
+    setReady(true);
+    sessionStorage.setItem("portfolio_visited", "true");
+  };
 
-//   const handleLoadingComplete = () => {
-//     setShowLoading(false);
-//     setShowLanding(true);
-//   };
+  if (showLoading) {
+    return <LoadingAnimation onComplete={handleLoadingComplete} />;
+  }
 
-//   if (showLoading) {
-//     return <LoadingAnimation onComplete={handleLoadingComplete} />;
-//   }
+  if (!ready) return null;
 
-//   if (showLanding) {
-//     return <LandingPage />;
-//   }
-
-//   return null;
-// }
-
-
-import React from 'react'
-
-function Page() {
   return (
-    <div>page</div>
-  )
+    <>
+      <HeroSection />
+      <AboutSection />
+      <SkillsSection />
+      <ProjectsSection />
+      <ContactSection />
+    </>
+  );
 }
-
-export default Page

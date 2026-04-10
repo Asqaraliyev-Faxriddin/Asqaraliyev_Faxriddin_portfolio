@@ -1,20 +1,81 @@
 {
-    "navbar": {
-      "home": "Bosh sahifa",
-      "skills": "Ko‘nikmalar",
-      "about": "Men haqimda",
-      "projects": "Loyihalar",
-      "contact": "Aloqa"
-    },
-    "landing": {
-      "name": "Asqaraliyev Faxriddin",
-      "title": "Full Stack Developer",
-      "subtitle": "O‘zbekistandan dunyoga qarab masshtabli tizimlar va haqiqiy yechimlarni yarataman",
-      "my_works_btn": "Mening ishlari →",
-      "contact_btn": "Bog'lanish",
-      "projects": "Loyihalar",
-      "age": "Yosh",
-      "languages": "Tillar"
-    }
+  "navbar": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hello, I'm",
+    "name": "Faxriddin Asqaraliyev",
+    "title": "NodeJS Backend Engineer",
+    "subtitle": "Full-Stack Developer with 1+ year experience in scalable systems, CRM, multi-tenant architecture, and AI integrations.",
+    "my_works_btn": "My Projects",
+    "contact_btn": "Contact Me",
+    "projects_count": "Projects",
+    "experience": "Experience",
+    "technologies": "Technologies"
+  },
+  "about": {
+    "title": "About Me",
+    "description": "Full-Stack Developer with 1+ year experience in scalable systems, CRM, multi-tenant architecture, and AI integrations. I love turning complex problems into simple, beautiful, and intuitive solutions.",
+    "info_title": "Personal Info",
+    "name_label": "Name",
+    "name_value": "Faxriddin Asqaraliyev",
+    "role_label": "Role",
+    "role_value": "NodeJS Backend Engineer",
+    "location_label": "Location",
+    "location_value": "Uzbekistan",
+    "languages_label": "Languages",
+    "languages_value": "Uzbek, English, Russian"
+  },
+  "skills": {
+    "title": "My Skills",
+    "subtitle": "Technologies and tools I work with",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "tools": "Tools & Others"
+  },
+  "projects": {
+    "title": "My Projects",
+    "subtitle": "Some of the projects I have worked on",
+    "frontend_repo": "Frontend",
+    "backend_repo": "Backend",
+    "source_code": "Source Code",
+    "live_demo": "Live Website",
+    "shifoyoli_title": "ShifoYoli",
+    "shifoyoli_desc": "A comprehensive healthcare platform connecting patients with medical specialists. Features appointment booking, doctor profiles, and patient management system.",
+    "shifoyoli_tech": "React, Node.js, PostgreSQL, REST API",
+    "fixoo_title": "Fixoo",
+    "fixoo_desc": "A service marketplace connecting users with local specialists for home repair, design, and maintenance services. Live platform with real users.",
+    "fixoo_tech": "Next.js, NestJS, PostgreSQL, WebSocket",
+    "lms_title": "LMS Platform",
+    "lms_desc": "A learning management system for online education with course creation, student enrollment, progress tracking, and certificate generation.",
+    "lms_tech": "React, Node.js, MongoDB, JWT Auth",
+    "telegram_bot_title": "Telegram Bot",
+    "telegram_bot_desc": "An automated Telegram bot for order management, user notifications, and customer support integration with business workflows.",
+    "telegram_bot_tech": "Node.js, Telegraf, PostgreSQL, n8n"
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Feel free to reach out. I'd love to hear from you!",
+    "first_name": "First Name",
+    "last_name": "Last Name",
+    "telegram_username": "Telegram Username",
+    "email": "Email",
+    "question": "Your Question",
+    "submit": "Send Message",
+    "sending": "Sending...",
+    "success": "Message sent successfully!",
+    "error": "Failed to send message. Please try again.",
+    "validation_required": "This field is required",
+    "validation_email": "Please enter a valid email"
+  },
+  "footer": {
+    "desc": "Building digital experiences with passion and precision.",
+    "quick_links": "Quick Links",
+    "connect": "Connect",
+    "rights": "All rights reserved."
   }
-  
+}

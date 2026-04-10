@@ -1,19 +1,81 @@
 {
   "navbar": {
     "home": "Bosh sahifa",
-    "skills": "Ko‘nikmalar",
     "about": "Men haqimda",
+    "skills": "Ko'nikmalar",
     "projects": "Loyihalar",
     "contact": "Aloqa"
   },
-  "landing": {
+  "hero": {
+    "greeting": "Salom, men",
     "name": "Asqaraliyev Faxriddin",
-    "title": "Full Stack Developer",
-    "subtitle": "O‘zbekistandan dunyoga qarab masshtabli tizimlar va haqiqiy yechimlarni yarataman",
-    "my_works_btn": "Mening ishlari →",
+    "title": "NodeJS Backend Engineer",
+    "subtitle": "Kengayuvchan tizimlar, CRM, multi-tenant arxitektura va sun'iy intellekt integratsiyalari bo'yicha 1+ yillik tajribaga ega Full-Stack Dasturchi.",
+    "my_works_btn": "Loyihalarim",
     "contact_btn": "Bog'lanish",
-    "projects": "Loyihalar",
-    "age": "Yosh",
-    "languages": "Tillar"
+    "projects_count": "Loyihalar",
+    "experience": "Tajriba",
+    "technologies": "Texnologiyalar"
+  },
+  "about": {
+    "title": "Men haqimda",
+    "description": "Kengayuvchan tizimlar, CRM, multi-tenant arxitektura va sun'iy intellekt integratsiyalari bo'yicha 1+ yillik tajribaga ega Full-Stack Dasturchi. Murakkab muammolarni oddiy, chiroyli va qulay yechimlarga aylantirishni yaxshi ko'raman.",
+    "info_title": "Shaxsiy ma'lumotlar",
+    "name_label": "Ism",
+    "name_value": "Asqaraliyev Faxriddin",
+    "role_label": "Kasp",
+    "role_value": "NodeJS Backend Engineer",
+    "location_label": "Manzil",
+    "location_value": "O'zbekiston",
+    "languages_label": "Tillar",
+    "languages_value": "O'zbek, Ingliz, Rus"
+  },
+  "skills": {
+    "title": "Ko'nikmalarim",
+    "subtitle": "Men foydalanadigan texnologiya va vositalar",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "tools": "Vositalar"
+  },
+  "projects": {
+    "title": "Loyihalarim",
+    "subtitle": "Men ishlagan ba'zi loyihalar",
+    "frontend_repo": "Frontend",
+    "backend_repo": "Backend",
+    "source_code": "Manba kodi",
+    "live_demo": "Jonli Sayt",
+    "shifoyoli_title": "ShifoYoli",
+    "shifoyoli_desc": "Bemorlarni tibbiy mutaxassislar bilan bog'laydigan keng qamrovli sog'liqni saqlash platformasi. Qabul qilish, shifokor profillari va bemor boshqaruv tizimi.",
+    "shifoyoli_tech": "React, Node.js, PostgreSQL, REST API",
+    "fixoo_title": "Fixoo",
+    "fixoo_desc": "Foydalanuvchilarni uy ta'mirlash, dizayn va texnik xizmat ko'rsatish bo'yicha mahalliy mutaxassislar bilan bog'laydigan xizmat bozori. Haqiqiy foydalanuvchilar bilan jonli platforma.",
+    "fixoo_tech": "Next.js, NestJS, PostgreSQL, WebSocket",
+    "lms_title": "LMS Platforma",
+    "lms_desc": "Onlayn ta'lim uchun kurs yaratish, talabalar ro'yxatga olish, taraqqiyotni kuzatish va sertifikat berish imkoniyatlariga ega o'quv boshqaruv tizimi.",
+    "lms_tech": "React, Node.js, MongoDB, JWT Auth",
+    "telegram_bot_title": "Telegram Bot",
+    "telegram_bot_desc": "Buyurtmalarni boshqarish, foydalanuvchi xabarnomalarini yuborish va biznes jarayonlari bilan mijozlarga xizmat ko'rsatishni integratsiya qilish uchun avtomatlashtirilgan Telegram bot.",
+    "telegram_bot_tech": "Node.js, Telegraf, PostgreSQL, n8n"
+  },
+  "contact": {
+    "title": "Bog'lanish",
+    "subtitle": "Bemalol murojaat qiling. Sizdan eshitishdan xursand bo'laman!",
+    "first_name": "Ism",
+    "last_name": "Familiya",
+    "telegram_username": "Telegram username",
+    "email": "Elektron pochta",
+    "question": "Savolingiz",
+    "submit": "Xabar yuborish",
+    "sending": "Yuborilmoqda...",
+    "success": "Xabar muvaffaqiyatli yuborildi!",
+    "error": "Xabar yuborishda xatolik. Qayta urinib ko'ring.",
+    "validation_required": "Bu maydon to'ldirilishi shart",
+    "validation_email": "To'g'ri email kiriting"
+  },
+  "footer": {
+    "desc": "Ishtiyoq va aniqlik bilan raqamli tajribalar yaratish.",
+    "quick_links": "Tezkor havolalar",
+    "connect": "Bog'lanish",
+    "rights": "Barcha huquqlar himoyalangan."
   }
 }
